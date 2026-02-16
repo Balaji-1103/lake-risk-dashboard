@@ -1,0 +1,11 @@
+system:index,Encroachment_Percent,Lake,Risk_Category,Risk_Score,Water_Stress_Score,.geo
+00000000000000000005,75.89652662868383,Nagawara Lake,High,50.27580267491308,11.844716744256957,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00000000000000000000,71.61206957507305,Agara Lake,High,50.797239776180156,19.574995077840818,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00000000000000000002,58.473824386591936,Hebbal Lake,Medium,44.467649207725024,23.45838643942466,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00000000000000000003,78.18220689706176,Jakkur Lake,Critical,86.86268449903238,99.8834009019883,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00000000000000000004,73.73802819096622,Madiwala Lake,High,54.49773517193696,25.637295643393077,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00000000000000000008,74.60196809541175,Varthur Lake,Critical,84.75118500431962,99.97501036768143,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00000000000000000009,60.251579350331085,Yelahanka Lake,Medium,39.253185544156594,7.755594834894863,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00000000000000000006,59.220903776782144,Sankey Tank,Medium,40.85855291397219,13.315026619757264,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00000000000000000001,66.01907671657497,Bellandur Lake,Critical,75.25232255398831,89.10219131010831,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00000000000000000007,56.710566945444285,Halasuru lake,Medium,40.50307949949561,16.1918483305726,"{""type"":""MultiPoint"",""coordinates"":[]}"
